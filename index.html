@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio S4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header id="header">
+
+        <nav class="navbar">
+
+            <h1 class="logo">Bienvenue</h1>
+
+            <ul class="nav-links">
+                <li><a href="#hero">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#galerie">Galerie</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#contacts">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section id="hero" class="hero">
+
+            <div class="hero-content">
+
+                <h2>Bonjour</h2>
+
+                <h1>Je suis NDOUKOU MAMBOU Don Réeel</h1>
+
+                <p>
+                    Développeur FullStack Junior passionné par le développement Web et Mobile.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projets" class="btn">Voir mes projets</a>
+
+                    <a href="#contacts" class="btn btn-outline">Me contacter</a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT -->
+
+        <section id="about" class="about">
+
+            <div class="about-text">
+
+                <h2>À propos de moi</h2>
+
+                <p>
+
+                    Étudiant en deuxième année de Génie Logiciel à l'Institut de Gestion et Technologie IGT et actuellement en formation FullStack chez Akieni Academy pour leur Cohorte 2 dedié à la formation des jeunes aux métiers du numérique.
+
+                </p>
+
+            </div>
+
+            <div class="about-image">
+
+                <img class="img" src="public/akieni.png" alt="Photo de Réel">
+
+            </div>
+
+        </section>
+
+        <section id="competences" class="skills">
+
+            <h2>Mes compétences</h2>
+
+            <div class="skills-container">
+
+                <div class="skill">HTML5</div>
+                <div class="skill">CSS3</div>
+                <div class="skill">Flexbox</div>
+                <div class="skill">CSS Grid</div>
+                <div class="skill">JavaScript</div>
+
+            </div>
+
+        </section>
+
+        <section id="services" class="services">
+
+            <h2 class="reel">Mes services</h2>
+
+            <div class="services-container">
+
+                <article class="service-card">
+                    <h3>Développement Web</h3>
+                    <p>Création de sites modernes et responsives.</p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Développement Mobile</h3>
+                    <p>Applications performantes.</p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Maintenance</h3>
+                    <p>Correction et amélioration des applications.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section id="projets" class="projects">
+
+            <h2 class="reel">Mes projets</h2>
+
+            <div class="card-deck">
+
+                <article class="card">
+
+                    <h3>Site E-commerce</h3>
+
+                   <p>Site e-commerce pour un client le permettant à mettre en avant ses nouveaux articles afin que ses clients soit en tendance.</p>
+                   <a class="btn" href="https://reelndoukou.github.io/Site-e-commerce/index.html">Voir</a>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Site Vitrine</h3>
+
+                    <p>Un site vitrine pour une Start-up offrant des services de création de site Web et Mobile nommée LOUSELENGO.</p>
+                    <a class="btn" href="https://louselengo.netlify.app">Voir</a>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Portfolio</h3>
+
+                    <p>Je vous donne l'honneur de visiter mon ancien portfolio  et vous verrez les quelques changements que j'ai amélioré sur ce site.</p>
+                    <a class="btn" href="https://reelndoukou.github.io/PortFolio_ReelNdoukou/">Voir</a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+      
+
+        <section id="galerie" class="gallery">
+
+            <h2 class="reel">Galerie</h2>
+
+            <div class="bento-grid">
+
+                <div class="box box1">1</div>
+                <div class="box box2">2</div>
+                <div class="box box3">3</div>
+
+            </div>
+
+        </section>
+
+       
+
+        <section id="dashboard">
+
+            <h2 class="reel">Dashboard</h2>
+
+            <div class="holy-grail">
+
+                <aside class="left-sidebar">
+
+                    Navigation
+
+                </aside>
+
+                <main class="dashboard-content">
+
+                    Contenu principal
+
+                </main>
+
+                <aside class="right-sidebar">
+
+                    Informations
+
+                </aside>
+
+            </div>
+
+        </section>
+
+        
+
+         <section id="contacts" class="card contact-section">
+            <h2 class="reel">Me contacter</h2>
+            <form class="contact-form">
+                <fieldset class="form-group">
+                    <legend>Information de contact</legend>
+                    
+                    <p>
+                        <label for="name">Noms :</label>
+                        <input type="name" id="name" name="name">
+                    </p>
+
+                    <p>
+                        <label for="email">Email :</label>
+                        <input type="email" id="email" name="email">
+                    </p>
+
+                    <label for="message">Message :</label>
+                    <p>
+                        <textarea name="text" id="text" class="textarea">
+                        </textarea>
+                    </p>
+
+                    <p>
+                        <label for="sujet">Sujet</label>
+                        <select name="sujet" id="sujet">
+                            <option value="question">Question</option>
+                            <option value="projet">Projet</option>
+                            <option value="encouragement">encouragement</option>
+                            <option value="autres">autres</option>
+                        </select>
+                    </p>
+                </fieldset>
+                <button type="submit" class="btn">Envoyer</button>
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <p>© 2026 Réel NDOUKOU</p>
+        <p>Email: reelndoukou@gmail.com </p>
+        <p>Téléphone: +242 06 480 1469</p>
+
+    </footer>
+
+</body>
+
+</html>

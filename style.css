@@ -1,0 +1,401 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    line-height:1.6;
+    background:#fceeee;
+}
+
+.navbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 10%;
+
+    background:#145299;
+
+}
+
+.logo{
+
+    color:white;
+    
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    gap:25px;
+
+    list-style:none;
+
+}
+
+.nav-links a{
+
+    color:white;
+
+    text-decoration:none;
+
+}
+
+
+.hero{
+
+    height:90vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+    background-image: 
+    url("public/pont.jpg");
+    background-size: cover;
+    background-position: center;
+
+}
+
+.hero-buttons{
+
+    margin-top:20px;
+
+}
+
+.btn{
+
+    display:inline-block;
+
+    padding:12px 25px;
+
+    background:#0077ff;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:6px;
+
+    margin:5px;
+
+}
+
+.btn-outline{
+
+    background:white;
+
+    color:#0077ff;
+
+    border:2px solid #0077ff;
+
+}
+
+
+.about{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:70px 10%;
+
+    gap:50px;
+
+}
+
+
+.about img{
+
+    width:500px;
+    height: 550px;
+
+}
+
+
+
+.skills{
+
+    padding:70px 10%;
+
+}
+
+.skills-container{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:20px;
+
+}
+
+.skill{
+
+    background:#0077ff;
+
+    color:white;
+
+    padding:20px;
+
+    border-radius:10px;
+
+}
+
+.reel{
+    justify-content: center;
+    text-align: center;
+}
+
+.services{
+
+    padding:70px 10%;
+
+}
+
+
+.services-container{
+
+    display:flex;
+
+    gap:20px;
+
+}
+
+.service-card{
+
+    background:white;
+
+    padding:25px;
+
+    flex:1;
+
+    border-radius:10px;
+
+}
+
+
+
+.card-deck{
+
+    display:flex;
+
+    gap:25px;
+
+    padding:50px 10%;
+
+}
+
+.card{
+
+    flex:1;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:10px;
+
+}
+
+.gallery{
+    padding: 70px 10%;
+}
+
+.bento-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    grid-template-rows:200px 200px;
+
+    gap:15px;
+
+    padding:50px 10%;
+
+}
+
+.img{
+    border-radius: 20px;
+}
+ .img:hover{
+    box-shadow: 15px 15px 15px rgb(10, 10, 10);
+    transition: 1s;
+ }
+
+.box{
+
+    background:#0077ff;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:30px;
+
+}
+
+.box1{
+
+    grid-column:span 2;
+
+}
+
+.box2{
+
+    grid-row:span 2;
+
+}
+
+.box5{
+
+    grid-column:span 2;
+
+}
+
+
+
+.holy-grail{
+
+    display:grid;
+
+    grid-template-columns:200px 1fr 200px;
+
+    gap:20px;
+
+    padding:50px 10%;
+
+}
+
+.left-sidebar,
+.right-sidebar,
+.dashboard-content{
+
+    background:white;
+
+    padding:25px;
+
+}
+
+.contact-form{
+    margin-top: 20px;
+}
+
+.form-group{
+    border:2px solid #0077ff;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.form-group p{
+    margin-bottom: 15px;
+}
+label{
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+input,
+select{
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #0077ff;
+}
+.textarea{
+     width: 100%;
+    padding: 12px;
+    border: 1px solid #0077ff;
+}
+input:focus,
+select:focus{
+    outline: none;
+    border-color: #0077ff;
+}
+.footer{
+
+   background:#145299;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+
+
+@media(max-width:768px){
+
+.about{
+
+flex-direction:column;
+
+}
+
+.card-deck{
+
+flex-direction:column;
+
+}
+
+.services-container{
+
+flex-direction:column;
+
+}
+
+.holy-grail{
+
+grid-template-columns:1fr;
+
+}
+
+.bento-grid{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+.navbar{
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.nav-links{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+.contact-form{
+
+width:100%;
+
+}
+
+}
